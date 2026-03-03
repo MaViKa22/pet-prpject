@@ -1,6 +1,5 @@
 # pet-prpject
 
-**Hello world!!!**
 `Hello!`
 
 # 🚀 Название проекта
